@@ -1,0 +1,174 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+nav{
+    display: flex;
+    position: fixed;
+    z-index: 1000;
+    justify-content: space-between;
+    box-shadow: 10px 10px 10px grey;
+    padding: 15px;
+    background-color: white;
+    width: 97%;
+}
+nav a{
+    text-decoration: none;
+    color: black;
+    font-size: 20px;
+    letter-spacing: 7px;
+    padding: 8px 16px;
+}
+nav span{
+    font-weight: bold;
+}
+nav a:hover{
+    background-color: #ccc;
+}
+.sec1{
+    display: flex;
+    background-image:url(architect.jpg);
+    height: 100vh;
+    background-size: cover;
+    background-repeat: no-repeat;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    font-size: 40px;
+}
+.sec1 span{
+   font-weight: bold;
+   background-color: black;
+   opacity: 0.7;
+   font-size: 40px;
+   margin-right:7px ;
+   padding: 10px;
+}
+.projects{
+    padding: 20px;
+}
+.projects .header {
+    font-size: 30px;
+    padding: 32px 16px;
+    font-weight: bold;
+}
+.projects .header p{
+    padding: 16px 0;
+}
+.projects .insideprojects{
+    display: flex;
+    justify-content: space-around;
+}
+.projects .insideprojects .img-container{
+    width: 23%;
+}
+.projects .insideprojects .img-container img{
+    width: 100%;
+}
+.about{
+    padding: 8px 16px;
+}
+.about .header{
+    font-size: 30px;
+    padding:32px 16px;
+    font-weight: bold;
+}
+.about .header p{
+    padding: 16px 0;
+}
+.about .aboutus{
+    font-size: 15px;
+    line-height: 1.5;
+    margin: 15px 0px;
+}
+.about .insideabout{
+    display: flex;
+    justify-content: space-around;
+    padding: 0 8px;
+    margin-top:10px ;
+}
+.about .insideabout .img-container{
+    width: 23%;
+}
+.about .insideabout .img-container img{
+    width: 100%;
+    filter: grayscale(70%);
+}
+.about .insideabout .img-container .name{
+    font-size: 20px;
+    font-weight: bold;
+    margin: 10px 0;
+}
+.about .insideabout .img-container .position{
+    font-size: 15px;
+    color: grey;
+    margin: 15px 0;
+}
+.about .insideabout .img-container .qualities{
+    font-size: 16px;
+    line-height: 1.5;
+    margin: 10px 0;
+}
+.about .insideabout .img-container .contact{
+    padding: 8px 16px;
+    background-color: #f1f1f1;
+    color: black;
+    border: none;
+    width: 100%;
+}
+.about .insideabout .img-container .contact:hover{
+    background-color: #ccc;
+}
+.Contact{
+    padding: 32px 16px;
+}
+.Contact .header{
+    font-size: 30px;
+    font-weight: bold;
+    padding: 16px 0;
+}
+.Contact .header p{
+    padding: 16px 0;
+}
+.Contact .details{
+    font-size: 16px;
+    line-height: 1.5;
+    margin: 15px 0;
+}
+.Contact form input{
+   padding: 8px ;
+   margin: 16px 0;
+   width: 97%;
+}
+.Contact form button{
+    padding: 8px 16px;
+    margin: 16px 0;
+    background-color: black;
+    color: white;
+    border: none;
+}
+.Contact form button:hover{
+    background-color: #ccc;
+}
+.Contact .img-container{
+    padding: 0 16px;
+    width : 97%;
+}
+.Contact .img-container img{
+    width: 100%;
+}
+.end{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: black;   
+}
+.end a {
+    margin: 16px 0;
+    color: white;
+    text-decoration: none;
+}
+.end p {
+    margin: 16px 0;
+    color: white;
+}
